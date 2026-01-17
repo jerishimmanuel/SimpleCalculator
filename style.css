@@ -1,0 +1,33 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+input{
+    padding-right: 10px;
+    text-align: right;
+    font-size: 24px;
+    background-color: white;
+    color: black;
+
+}
+
+p{
+    font-size: 24px;
+    margin-left: 100px;
+    margin-top: 50px;
+}
+
+button{
+    margin-top: 10px;
+    margin-left: 200px;
+    font-size: 24px;
+    cursor: pointer;
+    width: 150px;
+    border: none;
+    background-color: aqua;
+    border-radius: 10px;
+}
+
+#clearInput{
+    margin-left: 20px;
+}

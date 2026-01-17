@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <input id="num1" value="0">
+    <input id="num2" value="0">
+    <button onclick="clearAll()" id="clearInput">Clear</button>
+    <br>
+    <p id="result">Result</p>
+    <br>
+    <button onclick="add()">Add</button>
+    <br>
+    <button onclick="subtract()">Subtract</button>
+    <br>
+    <button onclick="multiply()">Multiply</button>
+    <br>
+    <button onclick="divide()">Divide</button>
+
+
+
+    <script>
+        var box1 = document.getElementById("num1");
+        var box2 = document.getElementById("num2");
+        var result = document.getElementById("result");
+        function add()
+        {
+            var box1value = Number(box1.value);
+            var box2value = Number(box2.value);
+            var total = box1value + box2value;
+            result.textContent = "Result " + total;
+        }
+        function subtract()
+        {
+            var box1value = Number(box1.value);
+            var box2value = Number(box2.value);
+            var total = box1value - box2value;
+            result.textContent = "Result " + total;
+        }
+        function multiply()
+        {
+            var box1value = Number(box1.value);
+            var box2value = Number(box2.value);
+            var total = box1value * box2value;
+            result.textContent = "Result " + total;
+        }
+        function divide()
+        {
+            var box1value = Number(box1.value);
+            var box2value = Number(box2.value);
+            var total = box1value / box2value;
+            result.textContent = "Result " + total;
+        }
+        function clearAll()
+        {
+            box1.value = 0;
+            box2.value = 0;
+            result.textContent = "Result";
+        }
+    </script>
+</body>
+</html>
